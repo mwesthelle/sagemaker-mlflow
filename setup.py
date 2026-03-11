@@ -67,6 +67,8 @@ setup(
         "Programming Language :: Python :: 3.10",
         "Programming Language :: Python :: 3.11",
         "Programming Language :: Python :: 3.12",
+        "Programming Language :: Python :: 3.13",
+        "Programming Language :: Python :: 3.14",
     ],
     # Require MLflow as a dependency of the plugin, so that plugin users can
     # simply install the plugin and then immediately use it with MLflow
